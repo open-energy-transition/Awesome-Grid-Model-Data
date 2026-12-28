@@ -93,11 +93,16 @@ Entries marked **[+ results]** also publish PLEXOS results, so a converted model
 
 #### AEMO (Australian Energy Market Operator)
 
-- **2024 Integrated System Plan (ISP)** [AEMO ISP 2024 PLEXOS Model](https://aemo.com.au/-/media/files/major-publications/isp/2024/supporting-materials/2024-isp-model.zip?la=en)
+- **2026 Integrated System Plan (ISP)** **[+ results]** Results per scenario in Excel. [Model](https://www.aemo.com.au/-/media/files/major-publications/isp/2026/isp-model/2026-isp-model.zip) | [Results](https://www.aemo.com.au/-/media/files/major-publications/isp/2026/supporting-materials/2026-isp-generation-and-storage-outlook.zip) | [Page with traces](https://www.aemo.com.au/energy-systems/major-publications/integrated-system-plan-isp/2026-integrated-system-plan-isp)
+- **2024 Integrated System Plan (ISP)** **[+ results]** Results per scenario in Excel. [Results](https://www.aemo.com.au/-/media/files/major-publications/isp/2024/supporting-materials/2024-isp-generation-and-storage-outlook.zip) | [AEMO ISP 2024 PLEXOS Model](https://aemo.com.au/-/media/files/major-publications/isp/2024/supporting-materials/2024-isp-model.zip?la=en)
 - **2022 Integrated System Plan (ISP)** [AEMO ISP 2022 PLEXOS Model](https://aemo.com.au/-/media/files/major-publications/isp/2022/2022-documents/2022-isp-model.zip?la=en)
 - **2020 Integrated System Plan (ISP)** [AEMO ISP 2020 PLEXOS Model](https://aemo.com.au/-/media/files/major-publications/isp/2020/2020-final-isp-model.zip?la=en)
 - **2018 Integrated System Plan (ISP)** 
   [AEMO ISP 2018 Input Data &amp; PLEXOS DLT Model](https://aemo.com.au/energy-systems/major-publications/integrated-system-plan-isp/2018-integrated-system-plan-isp)
+- **2024-2026 Electricity Statement of Opportunities (ESOO)** **[+ results]** Reliability model. The published 2026 model aggregates confidential unit data, so AEMO notes its results may differ.
+  - 2026: [Model](https://www.aemo.com.au/energy-systems/electricity/national-electricity-market-nem/nem-forecasting-and-planning/forecasting-and-reliability/nem-electricity-statement-of-opportunities-esoo) | [Results](https://www.aemo.com.au/-/media/files/electricity/nem/planning_and_forecasting/nem_esoo/2026/2026-esoo-results-workbook.xlsx)
+  - 2025: [Model](https://www.aemo.com.au/energy-systems/electricity/national-electricity-market-nem/nem-forecasting-and-planning/forecasting-and-reliability/nem-electricity-statement-of-opportunities-esoo/2025-nem-electricity-statement-of-opportunities-esoo) | [Results](https://www.aemo.com.au/-/media/files/electricity/nem/planning_and_forecasting/nem_esoo/2025/2025-esoo-results-workbook.xlsx)
+  - 2024: [Model](https://www.aemo.com.au/energy-systems/electricity/national-electricity-market-nem/nem-forecasting-and-planning/forecasting-and-reliability/nem-electricity-statement-of-opportunities-esoo/2024-nem-electricity-statement-of-opportunities-esoo) | [Results](https://www.aemo.com.au/-/media/files/electricity/nem/planning_and_forecasting/nem_esoo/2024/2024-esoo-results-workbook.xlsx)
 
 #### CAISO (California ISO)
 
@@ -106,7 +111,12 @@ Entries marked **[+ results]** also publish PLEXOS results, so a converted model
   - [CAISO IRP 2021 Stochastic 2026](https://www.caiso.com/documents/caiso-integrated-resource-planning-38mmt-coreportfolio-plexos-stochastic-2026.zip)
   - [CAISO IRP 2021 Stochastic 2030](https://www.caiso.com/documents/caiso-integrated-resource-planning-38mmt-coreportfolio-plexos-stochastic-2030.zip)
   - [CAISO IRP 2021 Deterministic 2026/2030](https://www.caiso.com/documents/caiso-integrated-resource-planning-38mmt-coreportfolio-plexos-deterministic-2026-2030.zip)
+- **2026 Summer Loads and Resources Assessment** [CAISO 2026 Summer Stochastic Model](https://www.caiso.com/documents/2026-summer-loads-and-resources-assessment-public-stochastic-model.zip)
 - **2025 Summer Loads and Resources Assessment** [CAISO 2025 Summer Stochastic Model](https://www.caiso.com/documents/2025-summer-loads-and-resources-assessment-public-stochastic-model.zip)
+- **2022 IRP 38MMT PSP Stochastic PLEXOS Models** [2022](https://www.caiso.com/documents/caiso-irp22-stochastic-2022-0305.zip) | [2023](https://www.caiso.com/documents/caiso-irp22-stochastic-2023-0305.zip) | [2024](https://www.caiso.com/documents/caiso-irp22-stochastic-2024-0305.zip) | [2026](https://www.caiso.com/documents/caiso-irp22-stochastic-2026-0305.zip) | [2032](https://www.caiso.com/documents/caiso-irp22-stochastic-2032-0305.zip)
+- **2019-20 IRP 38MMT PLEXOS Models** [Deterministic](https://www.caiso.com/documents/caiso-irp19-20-38mmt-2019iepr-deterministicmodel-110920.zip) | [Stochastic 2026](https://www.caiso.com/documents/caiso-irp19-20-38mmt-2019iepr-stochastic-model-2026-1129.zip) | [Stochastic 2030](https://www.caiso.com/documents/caiso-irp19-20-38mmt-2019iepr-stochastic-model-2030-1129.zip)
+- **2017-18 IRP Hybrid Conforming Portfolio, study year 2030** **[+ results]** ST, 12 monthly runs. The model file is close to, but not identical with, the one in the run logs. [Model](https://www.caiso.com/documents/caiso-plexos-model-2017-18-irp-hcp-01222019.zip) | [Results](https://www.caiso.com/documents/caiso-plexos-results-2017-18-irp-hcp-01222019.zip)
+- **2011 33% Renewables Integration Study** PLEXOS 5 database (`.mdb`). [CAISO 33% RPS PLEXOS Model](https://www.caiso.com/documents/33rpsintegrationstudystep2productionsimulationfullplexosmodeldataupdatedjun92011.zip)
 
 #### CEN (Coordinador Eléctrico Nacional, Chile)
 
@@ -134,6 +144,13 @@ Entries marked **[+ results]** also publish PLEXOS results, so a converted model
 
 - **2024 Economic Study: Public Capacity Expansion Model (2035-2050)** **[+ results]** LT. [ISO-NE Capacity Expansion PLEXOS Model](https://www.iso-ne.com/static-assets/documents/100024/2025_06_10_pac_capacity_expansion_model.zip)
 
+#### LG&E and KU (Kentucky, USA)
+
+Public work papers filed with the Kentucky Public Service Commission. The PLEXOS solution files are confidential; results are published as workbooks.
+
+- **2025 Certificate Case 2025-00045** **[+ results]** LT. [Model](https://psc.ky.gov/pscecf/2025-00045/rick.lovekamp@lge-ku.com/06062025040225/08-PSC_DR3_LGE_KU_Attach_to_Q8_%28b%29_-_Att_2_-_PLEXOSWorkpapers_-_PUBLIC_-_Part_1_of_2.zip) | [Results](https://psc.ky.gov/pscecf/2025-00045/rick.lovekamp@lge-ku.com/06062025040225/09-PSC_DR3_LGE_KU_Attach_to_Q8_%28b%29_-_Att_2_-_PLEXOSWorkpapers_-_PUBLIC_-_Part_2_of_2.zip) | [All filings](https://psc.ky.gov/PSC_WebNet/ViewCaseFilings.aspx?case=2025-00045)
+- **2024 Integrated Resource Plan 2024-00326** **[+ results]** LT. [Tax credit sensitivity](https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024124733/03-PSC_DR1_LGE_KU_Attach_to_Q6_-_No_ITC_Sensitivity_-_PUBLIC.zip) | [Solar cost sensitivity](https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024124733/08-PSC_DR1_LGE_KU_Attach_to_Q27_-_Solar_Cost_Sensitivity_-_PUBLIC.zip)
+
 #### NREL (National Renewable Energy Laboratory)
 
 - **5-bus Test System** [NREL 5-bus PLEXOS Model](https://github.com/NatLabRockies/HPC/blob/master/applications/plexos/RunFiles/5_bus_system_v2.xml)
@@ -155,6 +172,7 @@ Entries marked **[+ results]** also publish PLEXOS results, so a converted model
 
 - **Australia: replacing gas with pumped hydro in the NEM** (2026, modified from AEMO's 2024 ISP model) **[+ results]** Annual results in Excel. CC BY 4.0. [NEM Pumped Hydro PLEXOS Models](https://data.mendeley.com/datasets/ggr5v47vkj/1)
 - **Global: electrolytic hydrogen policy** (2025) CC BY 4.0. [Global Hydrogen PLEXOS Models](https://data.mendeley.com/datasets/pj7sxvmzy2/1)
+- **Heriot-Watt: PLEXOS to PSS/E framework** (2026) **[+ results]** Four cases with input data and PSS/E files. Results are time series in Excel. CC BY 4.0. [23-node](https://zenodo.org/records/22871284/files/01%20-%2023-Node.zip) | [IEEE 39-bus](https://zenodo.org/records/22871284/files/02%20-%20IEEE-39.ZIP) | [All-Island Ireland](https://zenodo.org/records/22871284/files/03%20-%20All-Irish.zip) | [Gulf region](https://zenodo.org/records/22871284/files/04%20-%20GCC.ZIP)
 - **Ireland: long-duration energy storage and solar profile bias** (2022) CC BY 4.0. [Ireland Storage PLEXOS Model](https://data.mendeley.com/datasets/jf27d9wy3z/1)
 - **Uzbekistan: planned nuclear power (2026-2040)** **[+ results]** LT and ST. CC BY 4.0. [Uzbekistan PLEXOS Models](https://zenodo.org/records/23750009)
 
@@ -164,6 +182,12 @@ Entries marked **[+ results]** also publish PLEXOS results, so a converted model
 - **2015 PLEXOS-World** [UCC 2015 PLEXOS-World Model](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/CBYXBY)
 - **EU Gas and Electricity Model** 
   [UCC EU Power &amp; Gas Model](https://www.dropbox.com/scl/fi/biv5n52x8s5pxeh06u2b1/EU-Power-Gas-Model.zip?rlkey=hmscke4vsknxbj6w18vosfyxb&e=1&dl=0)
+
+#### Results without a PLEXOS model file
+
+- **ENTSO-E and ENTSOG TYNDP 2024 Scenarios** PLEXOS output files and input tables. CC BY 4.0. [TYNDP 2024 Downloads](https://2024.entsos-tyndp-scenarios.eu/download/)
+- **PacifiCorp Integrated Resource Plans 2023-2027** LT and ST result workbooks. [PacifiCorp IRP Support](https://www.pacificorp.com/energy/integrated-resource-plan/support.html)
+- **PLEXOS-World: coal phase-out, India and Gulf region** (2021) Hourly ST results. CC BY 4.0. [CCG Datasets](https://zenodo.org/records/4646918)
 
 ### PowerWorld (`.pwb/.pwd`)
 
