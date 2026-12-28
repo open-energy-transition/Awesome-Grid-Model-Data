@@ -89,6 +89,8 @@ This repository is for educational and research use only. We do not host, own, o
 
 PLEXOS model data listed here are input XML files that are meant to contain the inputs required to run a PLEXOS model.
 
+Entries marked **[+ results]** also publish PLEXOS results, so a converted model can be compared with them. LT (long-term expansion), MT (medium-term) and ST (short-term dispatch) name the PLEXOS phase of those results, where checked. A licence is shown where the data repository states one; otherwise check the publisher's terms before reuse.
+
 #### AEMO (Australian Energy Market Operator)
 
 - **2024 Integrated System Plan (ISP)** [AEMO ISP 2024 PLEXOS Model](https://aemo.com.au/-/media/files/major-publications/isp/2024/supporting-materials/2024-isp-model.zip?la=en)
@@ -106,8 +108,35 @@ PLEXOS model data listed here are input XML files that are meant to contain the 
   - [CAISO IRP 2021 Deterministic 2026/2030](https://www.caiso.com/documents/caiso-integrated-resource-planning-38mmt-coreportfolio-plexos-deterministic-2026-2030.zip)
 - **2025 Summer Loads and Resources Assessment** [CAISO 2025 Summer Stochastic Model](https://www.caiso.com/documents/2025-summer-loads-and-resources-assessment-public-stochastic-model.zip)
 
+#### CEN (Coordinador Eléctrico Nacional, Chile)
+
+- **2030 Reliability Study** **[+ results]** ST, 11 cases in 53 steps each. [Model](https://www.coordinador.cl/wp-content/uploads/2025/01/Datos2030ST.zip) | [Results](https://www.coordinador.cl/wp-content/uploads/2025/01/Salidas2030ST.zip)
+- **2020 Coal Phase-out by 2025 Study** **[+ results]** ST, one hourly week in April 2026, seven cases. [CEN 2020 Decarbonisation PLEXOS Model](https://www.coordinador.cl/wp-content/uploads/2020/10/57-Bases-Deca25.zip)
+- **2019 Operation without Coal Study** **[+ results]** LT1 only. [LT1](https://www.coordinador.cl/wp-content/uploads/2019/01/Modelo-LT1.zip) | [LT1 results](https://www.coordinador.cl/wp-content/old-docs/2019/01/Salidas_LT1.zip) | [LT2](https://www.coordinador.cl/wp-content/uploads/2019/01/Modelo-LT2.zip) | [ST](https://www.coordinador.cl/wp-content/uploads/2019/01/Modelo-ST.zip)
+- **2017 Daily Operation Programme (LNG study)** **[+ results]** ST, three scenarios, includes the solver LP files. [CEN 2017 Daily PLEXOS Model](https://www.coordinador.cl/wp-content/old-docs/2017/10/Plexos.zip)
+- **2022-2023 Weekly LNG Programme** **[+ results]** MT, 69 models from July 2022 to October 2023. [Index](https://www.coordinador.cl/mercados/documentos/implementacion-norma-tecnica-gnl/identificacion-gnl-inflexible-segun-articulos-5-15-y-5-16/) | [Example: 26 October 2023](https://www.coordinador.cl/wp-content/uploads/2023/10/Modelo-Plexos-26-10-2023.zip)
+- **2021-2026 Monthly 12-month Operation Programme** **[+ results]** Published as "Bases y Resultados PLEXOS Mensual". [Index](https://www.coordinador.cl/operacion/documentos/estudios-de-la-programacion-de-la-operacion/programacion-mensual/) | [Example: November 2026](https://www.coordinador.cl/wp-content/uploads/2026/12/PLEXOS202611_mensual.zip)
+- **Long-term Generation Plan** (yearly) [Index](https://www.coordinador.cl/desarrollo/documentos/prospeccion-del-sen/proyeccion-de-oferta-y-escenarios-de-generacion-de-largo-plazo/)
+  - 2026: [Model](https://www.coordinador.cl/wp-content/uploads/2026/10/BD2026_Opt_SxGxTx_Red_V9_11.000_R03.7z)
+  - 2025 **[+ results]** LT: [Model](https://www.coordinador.cl/wp-content/uploads/2025/11/BD2025_Opt_SxGxTx_Red_V16-10.000-R07.zip) | [Results A](https://www.coordinador.cl/wp-content/uploads/2025/11/Salidas-Plexos-etapa-A.zip) | [Results B, C and D](https://www.coordinador.cl/wp-content/uploads/2025/11/Salidas-Plexos-etapa-B-C-y-D.zip)
+  - 2024 **[+ results]** LT: [Model](https://www.coordinador.cl/wp-content/uploads/2025/04/Base-de-Datos-PLEXOS.zip) | [Results](https://www.coordinador.cl/wp-content/uploads/2025/04/Salidas-PLEXOS.zip)
+  - 2023: [Model](https://www.coordinador.cl/wp-content/uploads/2025/11/BD2023_OptSxGxTx_V66.zip)
+  - 2022: [Model](https://www.coordinador.cl/wp-content/uploads/2025/11/BD_PlanObras_2022_VF.zip)
+  - 2021: [Model](https://www.coordinador.cl/wp-content/uploads/2021/01/Base-PLEXOS-%E2%80%93-Plan-de-Obras-2021.zip)
+  - 2020: [Model](https://www.coordinador.cl/wp-content/uploads/2020/02/Base-PLEXOS-Plan-de-Obras-2020.zip)
+- **2017 Transmission Expansion Proposal** [CEN 2017 Expansion PLEXOS Model](https://www.coordinador.cl/wp-content/uploads/2018/11/BD-Expansion-2017-Plexos.zip)
+
+#### GridMod
+
+- **RTS-GMLC Test System** **[+ results]** ST, day-ahead. [RTS-GMLC PLEXOS Model](https://github.com/GridMod/RTS-GMLC/tree/master/RTS_Data/FormattedData/PLEXOS)
+
+#### ISO New England
+
+- **2024 Economic Study: Public Capacity Expansion Model (2035-2050)** **[+ results]** LT. [ISO-NE Capacity Expansion PLEXOS Model](https://www.iso-ne.com/static-assets/documents/100024/2025_06_10_pac_capacity_expansion_model.zip)
+
 #### NREL (National Renewable Energy Laboratory)
 
+- **5-bus Test System** [NREL 5-bus PLEXOS Model](https://github.com/NatLabRockies/HPC/blob/master/applications/plexos/RunFiles/5_bus_system_v2.xml)
 - **Extended IEEE 118-bus Test System (High Renewables)** 
   [NREL IEEE 118-bus PLEXOS Model](https://db.bettergrids.org/bettergrids/handle/1001/120?mode=full#:~:text=File%20Description%20Size%20Format%20Export,on%20IEEE%20Transactions%20on%20Power)
 
@@ -117,10 +146,21 @@ PLEXOS model data listed here are input XML files that are meant to contain the 
 - **2021 SEM PLEXOS Model Validation (2021-2029)** [SEM 2021 PLEXOS Model](https://www.semcommittee.com/publications/sem-21-086-sem-plexos-model-validation-2021-2029-and-backcast-report)
 - **2020 SEM PLEXOS Forecast Model (2020-2025)**
   [SEM 2020 PLEXOS Model](https://www.semcommittee.com/publications/sem-20-003-sem-plexos-forecast-model-2020-2025)
+- **2018 I-SEM PLEXOS Validated Model (2018-2019)**
+  [SEM 2018 PLEXOS Model](https://www.semcommittee.com/files/semcommittee/media-files/SEM-18-010b%202017%20I-SEM_Public%20model.zip)
+- **2016 SEM PLEXOS Forecast Model (2016-2017)**
+  [SEM 2016 PLEXOS Model](https://www.semcommittee.com/files/semcommittee/media-files/SEM-16-025%20SEM%20MODEL_FINAL_Public_2016_17_0.zip)
+
+#### Studies with published models
+
+- **Australia: replacing gas with pumped hydro in the NEM** (2026, modified from AEMO's 2024 ISP model) **[+ results]** Annual results in Excel. CC BY 4.0. [NEM Pumped Hydro PLEXOS Models](https://data.mendeley.com/datasets/ggr5v47vkj/1)
+- **Global: electrolytic hydrogen policy** (2025) CC BY 4.0. [Global Hydrogen PLEXOS Models](https://data.mendeley.com/datasets/pj7sxvmzy2/1)
+- **Ireland: long-duration energy storage and solar profile bias** (2022) CC BY 4.0. [Ireland Storage PLEXOS Model](https://data.mendeley.com/datasets/jf27d9wy3z/1)
+- **Uzbekistan: planned nuclear power (2026-2040)** **[+ results]** LT and ST. CC BY 4.0. [Uzbekistan PLEXOS Models](https://zenodo.org/records/23750009)
 
 #### University College Cork
 
-- **2024 PLEXOS-World - Spatial Resolution Case Study** [UCC 2024 PLEXOS-World Model](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/NY1QW0)
+- **2024 PLEXOS-World - Spatial Resolution Case Study** **[+ results]** [UCC 2024 PLEXOS-World Model](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/NY1QW0)
 - **2015 PLEXOS-World** [UCC 2015 PLEXOS-World Model](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/CBYXBY)
 - **EU Gas and Electricity Model** 
   [UCC EU Power &amp; Gas Model](https://www.dropbox.com/scl/fi/biv5n52x8s5pxeh06u2b1/EU-Power-Gas-Model.zip?rlkey=hmscke4vsknxbj6w18vosfyxb&e=1&dl=0)
